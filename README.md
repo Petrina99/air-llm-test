@@ -7,8 +7,11 @@ A simple command line application that uses AirLLM to interact with language mod
 ### Run the application:
 
 Python 3.12 neeeded
+
 Create venv
+
 venv/Scripts/activate
+
 py main.py
 
 ## Notes
