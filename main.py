@@ -27,11 +27,11 @@ def main():
     while True:
         try:
             # Get user input with Serbian prompt
-            user_input = input("\nNapisi nesto AI-u konjino: ").strip()
+            user_input = input("\nNapisi nesto AI-u: ").strip()
             
             # Exit condition
             if user_input.lower() == 'quit':
-                print("Aj bok majmune!")
+                print("Aj bok!")
                 break
             
             # Skip empty input
